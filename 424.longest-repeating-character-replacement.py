@@ -55,7 +55,7 @@ class Solution:
             counts[s[r]] += 1
             # This can be optimized even further to remove
             # the max() scan below since the window doesn't
-            # actually ever to shrink if you've already found
+            # actually ever need to shrink if you've already found
             # a valid window with greater size.
             while r - l + 1 - max(counts.values()) > k:
                 # This can never go below 0 since
